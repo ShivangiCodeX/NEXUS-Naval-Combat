@@ -1,0 +1,24 @@
+
+# Compiled Java files
+out/
+*.class
+
+# Build output
+dist/
+package/
+
+# Installer output
+installer/
+installer-new/
+installer-final/
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+# Old backup source files
+src/network/Rematch-Backup/
